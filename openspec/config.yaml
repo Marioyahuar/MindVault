@@ -1,0 +1,16 @@
+project: MindVault
+stack:
+  - node.js: ">=18"        # MindVault Server (REST API + MCP Server)
+  - postgresql: latest      # almacenamiento principal
+  - tauri: "2.x"           # MindVault Flotante (cliente de captura)
+  - "@modelcontextprotocol/sdk": latest
+  - pg: latest              # cliente PostgreSQL para Node.js
+test_framework: null
+persistence_mode: openspec
+rules:
+  - codigo_y_comentarios: español
+  - variables_y_funciones: inglés (convención estándar)
+  - commits: solo con confirmación explícita del usuario
+  - push: solo con confirmación explícita del usuario
+  - acciones_destructivas: preguntar siempre antes de ejecutar
+  - scope_ambiguo: preguntar antes de implementar
